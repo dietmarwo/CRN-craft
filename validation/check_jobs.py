@@ -118,9 +118,9 @@ def main():
         "rows": [],
         "jobs": [],
         "protocol_pins": {
-            "fcmaes": "2960f434da30b7da80db8cbcea1fd3c2e0e2792e",
-            "worker_SDK": "ded566f6505efedbf3f2b55fac67e3ae79474616",
-            "runner": "ded566f6505efedbf3f2b55fac67e3ae79474616",
+            "fcmaes": "0948cd00b24204fd16f1816b0467eef409231789",
+            "worker_SDK": "f6719228f9f6e6f1784ddbdaf492651af97be9a3",
+            "runner": "f6719228f9f6e6f1784ddbdaf492651af97be9a3",
         },
     }
     raw = {"schema": "crn-craft.jobs-validation-raw/0.1", "jobs": [], "other": []}

@@ -9,6 +9,16 @@ called out. Every contract is versioned on its own (`crn-craft.<kind>/<n>`).
 
 ### Changed
 
+- The optional jobs integration pins fcmaes-rust 0948cd0 (the head of its
+  #97, after release 0.6.0, the commit that moves its own optimization-jobs
+  pin there; the fcmaes crates are 0.6.0) and optimization-jobs f671922 (the
+  head of its #53, after release 0.6.0, whose guide names the releases of
+  11 and 14 December 2026; the job crates are 0.6.0), so both name one job
+  API. The lockfile changes in their git packages and gains `base64`, `hmac`
+  and `subtle`, which the 0.6.0 runner uses for signed uploads. Through a
+  runner built at f671922 the acceptance campaign passes, and its report
+  (`jobs-pin-f671922.json`) equals the ded566f report except for its
+  protocol pins.
 - The optional extras and CI use the optimizer releases of 27 November
   2026: `fit` installs `fcmaes-rust` 0.5.0 and `sqp-craft` 0.21.0 (were
   0.4.0 and 0.17.0), `publications` installs `fcmaes` 2.3.0 (was 2.2.0), and
